@@ -1,0 +1,5 @@
+<?php
+echo "<h1>✅ PHP fonctionne !</h1>";
+echo "<p>Date actuelle : " . date('d/m/Y H:i:s') . "</p>";
+phpinfo();
+?>
